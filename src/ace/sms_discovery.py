@@ -34,6 +34,12 @@ SMS_SOURCES: tuple[SmsSource, ...] = (
               notes="Public inboxes; no reservation or privacy."),
     SmsSource("online-sms-inbox", "OnlineSMSInbox", "https://onlinesmsinbox.com/terms-of-service",
               notes="Terms prohibit scraping/automated access beyond normal search indexing."),
+    SmsSource("7sim-net", "7SIM.NET", "https://7sim.net/temporary-numbers",
+              notes="Live public catalogue; page lists 20 countries and 106 numbers at search time."),
+    SmsSource("quackr", "Quackr", "https://quackr.io/pricing",
+              notes="Free shared public numbers; paid private-number plans are excluded."),
+    SmsSource("smsonline-cloud", "SMSOnline.cloud", "https://www.smsonline.cloud/service/sms",
+              notes="Site says public inboxes are visible and financial-service use is restricted."),
 )
 
 
