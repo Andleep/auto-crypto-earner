@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Example only - replace with a verified provider",
+    "url": "https://example.org/rewards",
+    "country_eligible": null,
+    "requires_deposit": false,
+    "requires_purchase": false,
+    "requires_subscription": false,
+    "requires_human_action": true,
+    "official_api": false,
+    "terms_url": null,
+    "payout_method": null,
+    "minimum_withdrawal": null
+  }
+]
