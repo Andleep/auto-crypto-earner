@@ -50,3 +50,28 @@ Checked: 2026-11-29. This is a research queue, not an endorsement or a list of g
 ## No earnings assertion
 
 No row in this catalogue is a verified earning. A provider's advertised payout history, rewards, or minimum does not prove that this user's account is eligible or that a payout will arrive. Only a transaction hash checked against a trusted blockchain explorer or a verified provider receipt can be counted.
+
+
+## Additional faucet network and candidates (second batch)
+
+The official FaucetPay directory reports 3,150 live listings that sent a payout through FaucetPay in the preceding seven days at the time of this check. This is useful for discovery, but does not prove that every listing is safe, available in Lebanon, or suitable for automation. Each listing must be screened individually for current terms, country eligibility, payout threshold, and bot restrictions.
+
+| Provider | Advertised model | Critical issue | Decision |
+|---|---|---|---|
+| FaucetPay faucet directory | Large directory of faucets with recent payout activity | Each faucet has independent terms and may require CAPTCHA, ads, and human action. | Use as a discovery feed only. |
+| Faucetino | Advertises 0.0001 USDT per 60-second claim to FaucetPay | CAPTCHA explicitly required to prevent automated claims; no bot API permission identified. | Manual only. |
+| Planet Faucet | Advertises 0.0001 USDT per 60-second claim to FaucetPay | CAPTCHA explicitly required; no bot API permission identified. | Manual only. |
+| Cryptodon Exchange Rewards | Advertises FaucetPay USDT faucet and ad rewards | CAPTCHA explicitly required; advertised average reward is dominated by the minimum tier and is not a realistic expected income claim. | Manual only; risk review required. |
+| Driplay | 30-minute faucet, daily bonus, tasks; claims minimum withdrawal from $0.002 | Terms explicitly prohibit bots, scripts, automated/anti-detect browsers, VPN/proxy and multiple accounts; also restrict reuse of payout address across accounts. | Manual only; never automate. |
+| USDPick | Hourly USDT faucet; advertises 1 USDT minimum withdrawal | Terms prohibit multiple accounts and bots/CAPTCHA automation; gambling is optional and excluded from this project. | Manual only; never automate. |
+
+Sources:
+- FaucetPay recent-paying faucet directory: https://faucetpay.io/faucets
+- Faucetino: https://faucetino.com/
+- Planet Faucet: https://planetfaucet.com/
+- Cryptodon: https://cryptodon.exchange/
+- Driplay terms: https://driplay.org/terms
+- Driplay FAQ: https://driplay.org/faq
+- USDPick FAQ: https://usdpick.io/faq
+
+**Do not sum advertised faucet rewards as projected income.** Faucetino/Planet Faucet's advertised 0.0001 USDT per minute would require solving CAPTCHA every time; automation is not permitted and the theoretical maximum is not a practical earning forecast.
