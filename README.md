@@ -14,12 +14,16 @@ An independent, zero-capital, evidence-first tracker for legitimate crypto rewar
 
 This software does not create income by itself. It discovers and organizes opportunities; actual earnings depend on provider eligibility, terms, available tasks, minimum withdrawal thresholds, and successful payouts. No income is claimed until a real transaction is verified.
 
+## FaucetPay integration boundary
+
+FaucetPay's documented API is primarily for faucet owners to pay users from a funded faucet; it is not a general-purpose API that lets this project claim rewards from a user's personal FaucetPay account. Never provide this project with a FaucetPay password or faucet-owner API key. The user's existing FaucetPay account can be used as a payout destination only when a reward provider explicitly supports it. See the [official API documentation](https://faucetpay.io/api-docs).
+
 ## Install and use
 
 ```bash
 python -m venv .venv
 . .venv/bin/activate
-pip install -e .
+pip install -e . pytest
 python -m pytest
 ace add sources.example.json
 ace list
