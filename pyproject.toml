@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-crypto-earner"
+version = "0.1.0"
+description = "Compliant, evidence-first tracker for no-deposit crypto rewards"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+ace = "ace.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
