@@ -52,5 +52,32 @@
     "public_shared": true,
     "automated_fetch_allowed": false,
     "notes": "Terms prohibit scraping or automated access beyond normal search-engine indexing."
+  },
+  {
+    "key": "7sim-net",
+    "name": "7SIM.NET",
+    "url": "https://7sim.net/temporary-numbers",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Live public catalogue; page listed 20 countries and 106 numbers when checked."
+  },
+  {
+    "key": "quackr",
+    "name": "Quackr",
+    "url": "https://quackr.io/pricing",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Free tier uses shared public numbers; paid private plans excluded."
+  },
+  {
+    "key": "smsonline-cloud",
+    "name": "SMSOnline.cloud",
+    "url": "https://www.smsonline.cloud/service/sms",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Site says public inboxes are visible and financial-service use is restricted."
   }
 ]
