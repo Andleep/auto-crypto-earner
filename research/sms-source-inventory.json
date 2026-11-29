@@ -1,0 +1,56 @@
+[
+  {
+    "key": "receive-smss",
+    "name": "Receive-SMSS",
+    "url": "https://receive-smss.com/",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Source supplied by the user. Recheck current terms before use."
+  },
+  {
+    "key": "thissms",
+    "name": "ThisSMS",
+    "url": "https://thissms.com/en/",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "The site describes inboxes and replies as public."
+  },
+  {
+    "key": "instantnum",
+    "name": "InstantNum",
+    "url": "https://instantnum.com/",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Public shared inboxes; not for banking, email recovery, or sensitive accounts."
+  },
+  {
+    "key": "receive-tmp-sms",
+    "name": "ReceiveTmpSMS",
+    "url": "https://receive-temp-sms.com/",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Public shared inboxes; not for banking or important two-factor authentication."
+  },
+  {
+    "key": "get-free-sms-number",
+    "name": "GetFreeSMSNumber",
+    "url": "https://getfreesmsnumber.com/",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Public inboxes are shared among users."
+  },
+  {
+    "key": "online-sms-inbox",
+    "name": "OnlineSMSInbox",
+    "url": "https://onlinesmsinbox.com/terms-of-service",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Terms prohibit scraping or automated access beyond normal search-engine indexing."
+  }
+]
