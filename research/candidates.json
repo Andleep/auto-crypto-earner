@@ -1,0 +1,15 @@
+[
+  {
+    "name": "FaucetPayME",
+    "url": "https://faucetpayme.com/",
+    "country_eligible": null,
+    "requires_deposit": false,
+    "requires_purchase": false,
+    "requires_subscription": false,
+    "requires_human_action": true,
+    "official_api": false,
+    "terms_url": "https://faucetpayme.com/terms",
+    "payout_method": "FaucetPay (provider-advertised; not verified for this user)",
+    "minimum_withdrawal": "Provider advertises direct faucet payouts and balance withdrawals from USD 0.10; verify current page before relying on it"
+  }
+]
