@@ -1,0 +1,91 @@
+[
+  {
+    "id": "cointiply",
+    "name": "Cointiply",
+    "url": "https://cointiply.com/",
+    "category": "crypto_rewards",
+    "entry_cost_usd": 0,
+    "deposit_required": false,
+    "payout_assets": [
+      "BTC",
+      "LTC",
+      "DOGE",
+      "DASH"
+    ],
+    "min_withdrawal_claims": {
+      "LTC_DOGE_DASH_USD": 3,
+      "BTC_USD": 5
+    },
+    "lebanon_eligibility": "unconfirmed",
+    "proof_level": "operator_claim_with_payout_history_claim",
+    "status": "country_check_required",
+    "note": "Official site says free/no deposit; offers and availability vary by profile and location. Confirm Lebanon before spending time."
+  },
+  {
+    "id": "vboost",
+    "name": "VBoost",
+    "url": "https://vboost.io/",
+    "category": "social_microtasks",
+    "entry_cost_usd": 0,
+    "deposit_required": false,
+    "payout_assets": [
+      "USDT",
+      "TRX",
+      "LTC",
+      "SOL",
+      "TON"
+    ],
+    "min_withdrawal_claims": {
+      "USD": 1
+    },
+    "lebanon_eligibility": "unconfirmed",
+    "proof_level": "operator_claim_and_sample_explorer_links_not_independently_verified",
+    "status": "manual_due_diligence_required",
+    "note": "Operator/legal identity, full terms and worker payout evidence require further verification. No account creation yet."
+  },
+  {
+    "id": "bountura",
+    "name": "Bountura",
+    "url": "https://bountura.com/",
+    "category": "offerwall_rewards",
+    "entry_cost_usd": 0,
+    "deposit_required": false,
+    "payout_assets": [
+      "USDC-Solana",
+      "USDG-Robinhood-Chain"
+    ],
+    "min_withdrawal_claims": {
+      "USD": 10
+    },
+    "lebanon_eligibility": "unconfirmed",
+    "proof_level": "operator_claim_beta_terms_available",
+    "status": "beta_country_check_required",
+    "note": "Beta terms; eligibility depends on supported country, device and offer provider. No VPN or duplicate accounts."
+  },
+  {
+    "id": "cloudsigma-referral",
+    "name": "CloudSigma Referral Partner Program",
+    "url": "https://www.cloudsigma.com/pages/referral-partner-program",
+    "category": "b2b_referral",
+    "entry_cost_usd": 0,
+    "deposit_required": false,
+    "payout_assets": [],
+    "lebanon_eligibility": "not_applicable_to_user_signup; partner terms need direct confirmation",
+    "proof_level": "official_program_terms",
+    "status": "qualified_b2b_lead_only",
+    "note": "15% lifetime share on qualifying revenue from real referred customers; requires business lead generation."
+  },
+  {
+    "id": "dent-tunz",
+    "name": "DENT / Tunz rewards",
+    "url": "https://shop.tunz.io/policies/terms-of-service",
+    "category": "in_app_rewards",
+    "entry_cost_usd": 0,
+    "deposit_required": false,
+    "payout_assets": [],
+    "lebanon_eligibility": "not_checked",
+    "proof_level": "official_terms_exclude_free_rewards_from_withdrawal",
+    "status": "excluded_not_withdrawable",
+    "note": "Free Earn rewards are app-only/non-withdrawable; official support reports withdrawals closed."
+  }
+]
