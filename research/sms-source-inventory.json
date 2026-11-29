@@ -79,5 +79,14 @@
     "public_shared": true,
     "automated_fetch_allowed": false,
     "notes": "Site says public inboxes are visible and financial-service use is restricted."
+  },
+  {
+    "key": "temp-number-co",
+    "name": "Temp-Number.co",
+    "url": "https://www.temp-number.co/",
+    "access_mode": "manual_public_review",
+    "public_shared": true,
+    "automated_fetch_allowed": false,
+    "notes": "Public shared inbox directory. Search snapshot showed 702 active numbers across 37 countries; counts are dynamic and no individual inboxes were inspected."
   }
 ]
